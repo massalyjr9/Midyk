@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Midyk — Serviettes hygiéniques lavables, écologiques et confortables. Fabriquées avec soin pour votre bien-être et celui de la planète." />
+  <title>Midyk — Serviettes hygiéniques lavables</title>
+
+  <!-- Polices : Fraunces (serif éditorial) + DM Sans (sans-serif moderne) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       BARRE D'ANNONCE
+  ====================================================== -->
+  <div class="announcement">
+    <div class="announcement-track">
+      <span>Livraison offerte dès 60€ ✦ Fabriqué en France ✦ -10% sur votre première commande avec Midyk10 ✦ Livraison offerte dès 60€ ✦ Fabriqué en France ✦ -10% sur votre première commande avec Midyk10 ✦</span>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       NAVIGATION
+  ====================================================== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">✿</span>
+        <span class="logo-text">Midyk</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#produits">Boutique</a>
+        <a href="#histoire">Notre histoire</a>
+        <a href="#fonctionnement">Fonctionnement</a>
+        <a href="#avis">Avis</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Recherche">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Compte">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Panier">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7h14l-1.5 12a2 2 0 0 1-2 1.8h-9A2 2 0 0 1 6.5 19L5 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Menu" id="menuToggle">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#produits">Boutique</a>
+      <a href="#histoire">Notre histoire</a>
+      <a href="#fonctionnement">Fonctionnement</a>
+      <a href="#avis">Avis</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <!-- ======================================================
+       1. HERO
+  ====================================================== -->
+  <section class="hero">
+    <!-- Formes décoratives en arrière-plan -->
+    <div class="hero-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal">— Nouvelle collection</p>
+
+      <h1 class="hero-title">
+        <span class="line reveal"><em>Réinventer</em> les règles,</span>
+        <span class="line reveal">en douceur.</span>
+      </h1>
+
+      <p class="hero-sub reveal">
+        Des serviettes hygiéniques lavables, douces pour votre corps,
+        respectueuses de la planète. Une nouvelle façon de vivre votre cycle.
+      </p>
+
+      <div class="hero-cta reveal">
+        <a href="#produits" class="btn btn-primary">
+          <span>Découvrir la collection</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#histoire" class="btn btn-ghost">Notre histoire</a>
+      </div>
+
+      <div class="hero-meta reveal">
+        <div class="meta-item">
+          <strong>10 000+</strong>
+          <span>Femmes accompagnées</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <strong>4.9/5</strong>
+          <span>Sur 2 300 avis</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <strong>0%</strong>
+          <span>Plastique, parfum, chlore</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicateur de scroll -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       2. PRODUIT 3D
+  ====================================================== -->
+  <section class="product-showcase">
+    <div class="showcase-bg" aria-hidden="true"></div>
+
+    <div class="showcase-grid">
+      <div class="showcase-text reveal">
+        <p class="eyebrow">— Notre signature</p>
+        <h2 class="section-title">
+          Pensée pour <em>vous</em>,<br/>conçue pour <em>durer</em>.
+        </h2>
+        <p class="section-lead">
+          Chaque serviette Midyk est composée de coton biologique certifié GOTS,
+          d'une couche absorbante en bambou et d'une membrane imperméable respirante.
+          Ultra-douce. Ultra-fiable. Ultra-belle.
+        </p>
+
+        <ul class="feature-list">
+          <li><span class="dot"></span> Coton bio certifié GOTS</li>
+          <li><span class="dot"></span> Absorption jusqu'à 12 heures</li>
+          <li><span class="dot"></span> Lavable plus de 300 fois</li>
+          <li><span class="dot"></span> Fabriquée en France</li>
+        </ul>
+      </div>
+
+      <!-- Mockup 3D du produit -->
+      <div class="product-3d" id="product3d">
+        <div class="product-3d-stage">
+          <div class="product-3d-shadow"></div>
+
+          <div class="product-card-3d" id="productCard3d">
+            <!-- Forme stylisée d'une serviette -->
+            <div class="pad">
+              <div class="pad-body">
+                <div class="pad-pattern">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="pad-wing pad-wing-left"></div>
+                <div class="pad-wing pad-wing-right"></div>
+                <div class="pad-button"></div>
+              </div>
+              <div class="pad-label">
+                <span>Midyk</span>
+                <small>jour · taille M</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Étiquettes flottantes -->
+          <div class="float-label float-label-1">
+            <span class="float-dot"></span>
+            <div>
+              <strong>Coton bio</strong>
+              <small>Certifié GOTS</small>
+            </div>
+          </div>
+          <div class="float-label float-label-2">
+            <span class="float-dot"></span>
+            <div>
+              <strong>Bambou absorbant</strong>
+              <small>Antibactérien naturel</small>
+            </div>
+          </div>
+          <div class="float-label float-label-3">
+            <span class="float-dot"></span>
+            <div>
+              <strong>Imperméable</strong>
+              <small>Membrane respirante</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       3. BÉNÉFICES
+  ====================================================== -->
+  <section class="benefits">
+    <div class="container">
+      <div class="benefits-header">
+        <p class="eyebrow reveal">— Pourquoi Midyk</p>
+        <h2 class="section-title reveal">
+          Quatre raisons<br/>de <em>changer</em>.
+        </h2>
+      </div>
+
+      <div class="benefits-grid">
+        <article class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M24 6c-8 6-12 12-12 20a12 12 0 0 0 24 0c0-8-4-14-12-20Z"/>
+              <path d="M18 28c2 4 6 6 12 4"/>
+            </svg>
+          </div>
+          <span class="benefit-num">01</span>
+          <h3>Écologique</h3>
+          <p>
+            Une seule serviette Midyk remplace 300 serviettes jetables.
+            Ensemble, réduisons les déchets plastiques.
+          </p>
+        </article>
+
+        <article class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M8 24c0-8 6-14 14-14h4c8 0 14 6 14 14v4c0 8-6 14-14 14h-4c-8 0-14-6-14-14v-4Z"/>
+              <path d="M16 24h16M24 16v16"/>
+            </svg>
+          </div>
+          <span class="benefit-num">02</span>
+          <h3>Confortable</h3>
+          <p>
+            Coton bio et bambou ultra-doux, sans irritation.
+            Vous oublierez que vous la portez.
+          </p>
+        </article>
+
+        <article class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="24" cy="24" r="16"/>
+              <path d="M24 14v20M19 18h7a3 3 0 0 1 0 6h-4a3 3 0 0 0 0 6h8"/>
+            </svg>
+          </div>
+          <span class="benefit-num">03</span>
+          <h3>Économique</h3>
+          <p>
+            Jusqu'à 1 800€ d'économies sur 5 ans.
+            Un investissement pour vous et la planète.
+          </p>
+        </article>
+
+        <article class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M14 24a10 10 0 0 1 17-7l3 3M34 14v6h-6"/>
+              <path d="M34 24a10 10 0 0 1-17 7l-3-3M14 34v-6h6"/>
+            </svg>
+          </div>
+          <span class="benefit-num">04</span>
+          <h3>Réutilisable</h3>
+          <p>
+            Plus de 300 lavages garantis. Une longévité exceptionnelle
+            sans compromis sur la performance.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       4. STORYTELLING
+  ====================================================== -->
+  <section class="story" id="histoire">
+    <div class="story-grid">
+      <div class="story-image reveal">
+        <div class="story-image-inner" data-parallax="0.15">
+          <!-- Composition graphique stylisée -->
+          <div class="story-visual">
+            <div class="story-circle"></div>
+            <div class="story-leaf">
+              <svg viewBox="0 0 200 200" width="100%" height="100%">
+                <path d="M100 20 Q140 60 140 110 Q140 170 100 180 Q60 170 60 110 Q60 60 100 20 Z M100 30 L100 175" fill="none" stroke="#4d5725" stroke-width="2" opacity="0.7"/>
+                <path d="M100 60 L80 80 M100 80 L75 105 M100 100 L78 125 M100 120 L80 145 M100 60 L120 80 M100 80 L125 105 M100 100 L122 125 M100 120 L120 145" stroke="#4d5725" stroke-width="1.5" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="story-tag">
+              <span>Fondée à Lyon</span>
+              <strong>2025</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-text reveal">
+        <p class="eyebrow">— Notre histoire</p>
+        <h2 class="section-title">
+          Née d'une <em>conviction</em>&nbsp;: votre corps mérite mieux.
+        </h2>
+        <div class="story-paragraphs">
+          <p>
+            Midyk est née en 2025 d'une question simple&nbsp;: pourquoi accepter,
+            chaque mois, des produits remplis de plastique, de parfums et de
+            substances controversées&nbsp;?
+          </p>
+          <p>
+            Avec Marième et Massaly, un duo passionné par le bien-être féminin,
+            nous avons imaginé une alternative douce, durable et belle.
+            Des serviettes que l'on aime porter, que l'on ose montrer.
+          </p>
+          <p>
+            Aujourd'hui, Midyk accompagne plus de 1&nbsp;00 femmes
+            dans leur quotidien. Notre mission&nbsp;: faire des règles un moment
+            plus serein, plus respectueux. De vous, et du vivant.
+          </p>
+        </div>
+
+        <div class="story-signature">
+          <span>Marième & Massaly,<br/>fondatrices</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       5. PRODUITS
+  ====================================================== -->
+  <section class="products" id="produits">
+    <div class="container">
+      <div class="products-header">
+        <div>
+          <p class="eyebrow reveal">— Notre collection</p>
+          <h2 class="section-title reveal">La <em>boutique</em>.</h2>
+        </div>
+        <div class="products-filter reveal">
+          <button class="filter-btn active" data-filter="all">Tout</button>
+          <button class="filter-btn" data-filter="jour">Jour</button>
+          <button class="filter-btn" data-filter="nuit">Nuit</button>
+          <button class="filter-btn" data-filter="kit">Kits</button>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <!-- Produit 1 — Pack Jour M -->
+        <article class="product-card reveal" data-category="jour">
+          <div class="product-media">
+            <span class="badge">Best-seller</span>
+            <div class="product-visual product-visual-1">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Pack Midyk Jour Taille M">
+                <defs>
+                  <linearGradient id="p1-pad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#a05754"/>
+                    <stop offset="100%" stop-color="#731e1d"/>
+                  </linearGradient>
+                  <linearGradient id="p1-bag" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#7c6347"/>
+                    <stop offset="100%" stop-color="#5d4831"/>
+                  </linearGradient>
+                  <linearGradient id="p1-mesh" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ebded4"/>
+                    <stop offset="100%" stop-color="#d4c2b0"/>
+                  </linearGradient>
+                  <pattern id="p1-mesh-dots" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+                    <circle cx="4" cy="4" r="0.8" fill="#7c6347" opacity="0.5"/>
+                  </pattern>
+                </defs>
+
+                <!-- Ombre douce -->
+                <ellipse cx="200" cy="450" rx="160" ry="14" fill="#000" opacity="0.1"/>
+
+                <!-- Sac waterproof (arrière-plan) -->
+                <g transform="translate(60 130) rotate(-8)">
+                  <path d="M0 30 Q0 0 30 0 L180 0 Q210 0 210 30 L210 240 Q210 270 180 270 L30 270 Q0 270 0 240 Z" fill="url(#p1-bag)"/>
+                  <path d="M0 30 Q0 0 30 0 L180 0 Q210 0 210 30 L210 50 L0 50 Z" fill="#000" opacity="0.15"/>
+                  <!-- Fermeture éclair -->
+                  <line x1="20" y1="38" x2="190" y2="38" stroke="#ebded4" stroke-width="1.5" opacity="0.6" stroke-dasharray="3 2"/>
+                  <circle cx="190" cy="38" r="4" fill="#ebded4"/>
+                  <!-- Logo -->
+                  <text x="105" y="160" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="22" fill="#ebded4" opacity="0.85">Midyk</text>
+                  <text x="105" y="180" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="8" letter-spacing="2" fill="#ebded4" opacity="0.5">WATERPROOF</text>
+                </g>
+
+                <!-- Sac de séchage en mesh (devant à gauche) -->
+                <g transform="translate(40 250) rotate(-12)">
+                  <path d="M0 20 Q0 0 20 0 L100 0 Q120 0 120 20 L120 130 Q120 150 100 150 L20 150 Q0 150 0 130 Z" fill="url(#p1-mesh)"/>
+                  <rect x="0" y="20" width="120" height="125" fill="url(#p1-mesh-dots)" opacity="0.7"/>
+                  <!-- Cordon -->
+                  <path d="M30 5 Q60 -10 90 5" stroke="#7c6347" stroke-width="2" fill="none"/>
+                  <circle cx="30" cy="5" r="3" fill="#7c6347"/>
+                  <circle cx="90" cy="5" r="3" fill="#7c6347"/>
+                  <text x="60" y="80" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="2" fill="#7c6347" opacity="0.7">SÉCHAGE</text>
+                </g>
+
+                <!-- 3 Serviettes pliées (devant à droite, empilées) -->
+                <g transform="translate(210 200)">
+                  <!-- Serviette 3 (du bas) -->
+                  <g transform="translate(15 90) rotate(8)">
+                    <rect x="0" y="0" width="140" height="50" rx="8" fill="url(#p1-pad)" opacity="0.85"/>
+                    <rect x="0" y="0" width="140" height="50" rx="8" fill="none" stroke="#000" stroke-width="0.5" opacity="0.15"/>
+                  </g>
+                  <!-- Serviette 2 (milieu) -->
+                  <g transform="translate(8 50) rotate(4)">
+                    <rect x="0" y="0" width="140" height="50" rx="8" fill="url(#p1-pad)" opacity="0.92"/>
+                    <line x1="20" y1="25" x2="120" y2="25" stroke="#ebded4" stroke-width="0.5" opacity="0.3" stroke-dasharray="2 3"/>
+                  </g>
+                  <!-- Serviette 1 (du haut, dépliée légèrement pour montrer la forme) -->
+                  <g transform="translate(0 0) rotate(-2)">
+                    <rect x="0" y="0" width="140" height="50" rx="8" fill="url(#p1-pad)"/>
+                    <!-- Étiquette ailettes simulées par bandes claires -->
+                    <rect x="-8" y="20" width="12" height="10" rx="3" fill="url(#p1-pad)" opacity="0.7"/>
+                    <rect x="136" y="20" width="12" height="10" rx="3" fill="url(#p1-pad)" opacity="0.7"/>
+                    <circle cx="140" cy="25" r="1.5" fill="#ebded4"/>
+                    <text x="70" y="30" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#ebded4">Midyk</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Midyk Jour — Taille M</h3>
+              <p>3 serviettes + sac waterproof + sac séchage</p>
+            </div>
+            <span class="price">29€</span>
+          </div>
+        </article>
+
+        <!-- Produit 2 — Pack Nuit L -->
+        <article class="product-card reveal" data-category="nuit">
+          <div class="product-media">
+            <span class="badge badge-dark">Nouveau</span>
+            <div class="product-visual product-visual-2">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Pack Midyk Nuit Taille L">
+                <defs>
+                  <linearGradient id="p2-pad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ebded4"/>
+                    <stop offset="100%" stop-color="#c9b29a"/>
+                  </linearGradient>
+                  <linearGradient id="p2-bag" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3a1a1a"/>
+                    <stop offset="100%" stop-color="#1a0a0a"/>
+                  </linearGradient>
+                  <linearGradient id="p2-mesh" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#5a2a2a"/>
+                    <stop offset="100%" stop-color="#3a1a1a"/>
+                  </linearGradient>
+                  <pattern id="p2-mesh-grid" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <path d="M0 0 L6 0 M0 0 L0 6" stroke="#ebded4" stroke-width="0.3" opacity="0.4"/>
+                  </pattern>
+                </defs>
+
+                <ellipse cx="200" cy="450" rx="160" ry="14" fill="#000" opacity="0.18"/>
+
+                <!-- Sac waterproof central (vertical, plus grand pour taille L) -->
+                <g transform="translate(120 90)">
+                  <path d="M0 40 Q0 0 40 0 L120 0 Q160 0 160 40 L160 320 Q160 360 120 360 L40 360 Q0 360 0 320 Z" fill="url(#p2-bag)"/>
+                  <!-- Reflet -->
+                  <path d="M10 50 Q10 10 50 10 L60 10 L60 350 L40 350 Q10 350 10 320 Z" fill="#fff" opacity="0.05"/>
+                  <!-- Fermeture éclair -->
+                  <rect x="14" y="50" width="132" height="6" rx="2" fill="#000" opacity="0.4"/>
+                  <line x1="20" y1="53" x2="140" y2="53" stroke="#ebded4" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+                  <circle cx="138" cy="53" r="5" fill="#731e1d" stroke="#ebded4" stroke-width="0.5"/>
+                  <!-- Logo central -->
+                  <text x="80" y="200" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="32" fill="#ebded4">Midyk</text>
+                  <text x="80" y="220" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9" letter-spacing="3" fill="#ebded4" opacity="0.6">— NIGHT —</text>
+                  <text x="80" y="290" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="2" fill="#ebded4" opacity="0.4">WATERPROOF POUCH</text>
+                </g>
+
+                <!-- Petit sac séchage devant à gauche -->
+                <g transform="translate(35 280) rotate(-8)">
+                  <path d="M0 20 Q0 0 20 0 L90 0 Q110 0 110 20 L110 130 Q110 150 90 150 L20 150 Q0 150 0 130 Z" fill="url(#p2-mesh)"/>
+                  <rect x="0" y="20" width="110" height="125" fill="url(#p2-mesh-grid)"/>
+                  <path d="M25 5 Q55 -8 85 5" stroke="#ebded4" stroke-width="1.5" fill="none" opacity="0.7"/>
+                  <circle cx="25" cy="5" r="2.5" fill="#ebded4" opacity="0.7"/>
+                  <circle cx="85" cy="5" r="2.5" fill="#ebded4" opacity="0.7"/>
+                </g>
+
+                <!-- 3 Serviettes XL devant à droite -->
+                <g transform="translate(265 240)">
+                  <g transform="translate(10 80) rotate(10)">
+                    <rect x="0" y="0" width="120" height="58" rx="10" fill="url(#p2-pad)" opacity="0.85"/>
+                  </g>
+                  <g transform="translate(5 42) rotate(5)">
+                    <rect x="0" y="0" width="120" height="58" rx="10" fill="url(#p2-pad)" opacity="0.92"/>
+                  </g>
+                  <g transform="translate(0 0)">
+                    <rect x="0" y="0" width="120" height="58" rx="10" fill="url(#p2-pad)"/>
+                    <rect x="-8" y="22" width="12" height="14" rx="3" fill="url(#p2-pad)" opacity="0.7"/>
+                    <rect x="116" y="22" width="12" height="14" rx="3" fill="url(#p2-pad)" opacity="0.7"/>
+                    <circle cx="120" cy="29" r="1.5" fill="#731e1d"/>
+                    <text x="60" y="34" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="13" fill="#731e1d">Midyk</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Midyk Nuit — Taille L</h3>
+              <p>3 serviettes + sac waterproof + sac séchage</p>
+            </div>
+            <span class="price">35€</span>
+          </div>
+        </article>
+
+        <!-- Produit 3 — Pack Mini S -->
+        <article class="product-card reveal" data-category="jour">
+          <div class="product-media">
+            <div class="product-visual product-visual-3">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Pack Midyk Mini Taille S">
+                <defs>
+                  <linearGradient id="p3-pad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#a08a72"/>
+                    <stop offset="100%" stop-color="#7c6347"/>
+                  </linearGradient>
+                  <linearGradient id="p3-bag" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#c9b29a"/>
+                    <stop offset="100%" stop-color="#a08a72"/>
+                  </linearGradient>
+                  <linearGradient id="p3-mesh" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f5ede5"/>
+                    <stop offset="100%" stop-color="#d9c8b8"/>
+                  </linearGradient>
+                  <pattern id="p3-mesh-dots" x="0" y="0" width="7" height="7" patternUnits="userSpaceOnUse">
+                    <circle cx="3.5" cy="3.5" r="0.7" fill="#7c6347" opacity="0.5"/>
+                  </pattern>
+                </defs>
+
+                <ellipse cx="200" cy="450" rx="150" ry="14" fill="#000" opacity="0.1"/>
+
+                <!-- Sac waterproof petit (en haut à droite) -->
+                <g transform="translate(220 70) rotate(8)">
+                  <path d="M0 25 Q0 0 25 0 L130 0 Q155 0 155 25 L155 180 Q155 205 130 205 L25 205 Q0 205 0 180 Z" fill="url(#p3-bag)"/>
+                  <line x1="15" y1="32" x2="140" y2="32" stroke="#fff" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+                  <circle cx="140" cy="32" r="3.5" fill="#7c6347"/>
+                  <text x="77" y="115" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#fff" opacity="0.85">Midyk</text>
+                  <text x="77" y="135" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6" letter-spacing="2" fill="#fff" opacity="0.5">MINI · S</text>
+                </g>
+
+                <!-- Petit sac séchage (en haut à gauche) -->
+                <g transform="translate(40 90) rotate(-10)">
+                  <path d="M0 18 Q0 0 18 0 L95 0 Q113 0 113 18 L113 135 Q113 153 95 153 L18 153 Q0 153 0 135 Z" fill="url(#p3-mesh)"/>
+                  <rect x="0" y="18" width="113" height="130" fill="url(#p3-mesh-dots)" opacity="0.7"/>
+                  <path d="M25 4 Q56 -8 88 4" stroke="#7c6347" stroke-width="1.5" fill="none"/>
+                  <circle cx="25" cy="4" r="2.5" fill="#7c6347"/>
+                  <circle cx="88" cy="4" r="2.5" fill="#7c6347"/>
+                  <text x="56" y="80" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6" letter-spacing="2" fill="#7c6347" opacity="0.6">SÉCHAGE</text>
+                </g>
+
+                <!-- 5 serviettes mini en éventail (devant) -->
+                <g transform="translate(200 380)">
+                  <g transform="rotate(-30) translate(-50 -8)">
+                    <rect x="0" y="0" width="100" height="36" rx="6" fill="url(#p3-pad)" opacity="0.7"/>
+                  </g>
+                  <g transform="rotate(-15) translate(-50 -10)">
+                    <rect x="0" y="0" width="100" height="36" rx="6" fill="url(#p3-pad)" opacity="0.8"/>
+                  </g>
+                  <g transform="rotate(0) translate(-50 -12)">
+                    <rect x="0" y="0" width="100" height="36" rx="6" fill="url(#p3-pad)" opacity="0.9"/>
+                  </g>
+                  <g transform="rotate(15) translate(-50 -10)">
+                    <rect x="0" y="0" width="100" height="36" rx="6" fill="url(#p3-pad)" opacity="0.8"/>
+                  </g>
+                  <g transform="rotate(30) translate(-50 -8)">
+                    <rect x="0" y="0" width="100" height="36" rx="6" fill="url(#p3-pad)"/>
+                    <text x="50" y="22" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="11" fill="#ebded4">Midyk</text>
+                  </g>
+                </g>
+
+                <!-- Pastille "x5" -->
+                <g transform="translate(310 350)">
+                  <circle cx="0" cy="0" r="28" fill="#731e1d"/>
+                  <text x="0" y="-2" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#ebded4">×5</text>
+                  <text x="0" y="12" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6" letter-spacing="1" fill="#ebded4" opacity="0.7">SERVIETTES</text>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Midyk Mini — Taille S</h3>
+              <p>5 serviettes + sac waterproof + sac séchage</p>
+            </div>
+            <span class="price">25€</span>
+          </div>
+        </article>
+
+        <!-- Produit 4 — Kit Découverte -->
+        <article class="product-card reveal" data-category="kit">
+          <div class="product-media">
+            <span class="badge badge-green">-15%</span>
+            <div class="product-visual product-visual-4">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Kit Découverte Midyk">
+                <defs>
+                  <linearGradient id="p4-pad-day" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ebded4"/>
+                    <stop offset="100%" stop-color="#c9b29a"/>
+                  </linearGradient>
+                  <linearGradient id="p4-pad-night" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8a3534"/>
+                    <stop offset="100%" stop-color="#5e1817"/>
+                  </linearGradient>
+                  <linearGradient id="p4-pad-mini" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#a08a72"/>
+                    <stop offset="100%" stop-color="#7c6347"/>
+                  </linearGradient>
+                  <linearGradient id="p4-bag" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ebded4"/>
+                    <stop offset="100%" stop-color="#d4c2b0"/>
+                  </linearGradient>
+                  <pattern id="p4-mesh-dots" x="0" y="0" width="7" height="7" patternUnits="userSpaceOnUse">
+                    <circle cx="3.5" cy="3.5" r="0.7" fill="#4d5725" opacity="0.4"/>
+                  </pattern>
+                </defs>
+
+                <ellipse cx="200" cy="455" rx="170" ry="14" fill="#000" opacity="0.18"/>
+
+                <!-- Sac waterproof central beige (étiquette KIT) -->
+                <g transform="translate(115 60)">
+                  <path d="M0 35 Q0 0 35 0 L135 0 Q170 0 170 35 L170 290 Q170 325 135 325 L35 325 Q0 325 0 290 Z" fill="url(#p4-bag)"/>
+                  <line x1="14" y1="44" x2="156" y2="44" stroke="#7c6347" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+                  <circle cx="156" cy="44" r="4" fill="#7c6347"/>
+                  <!-- Étiquette circulaire -->
+                  <circle cx="85" cy="160" r="58" fill="none" stroke="#4d5725" stroke-width="1" opacity="0.5"/>
+                  <circle cx="85" cy="160" r="50" fill="#4d5725" opacity="0.95"/>
+                  <text x="85" y="148" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7" letter-spacing="3" fill="#ebded4">— KIT —</text>
+                  <text x="85" y="172" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="22" fill="#ebded4">Découverte</text>
+                  <text x="85" y="188" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6" letter-spacing="2" fill="#ebded4" opacity="0.7">3 SERVIETTES</text>
+                </g>
+
+                <!-- Sac séchage à gauche -->
+                <g transform="translate(30 280) rotate(-8)">
+                  <path d="M0 18 Q0 0 18 0 L92 0 Q110 0 110 18 L110 130 Q110 148 92 148 L18 148 Q0 148 0 130 Z" fill="#f5ede5"/>
+                  <rect x="0" y="18" width="110" height="125" fill="url(#p4-mesh-dots)"/>
+                  <path d="M22 4 Q55 -8 88 4" stroke="#4d5725" stroke-width="1.5" fill="none"/>
+                  <circle cx="22" cy="4" r="2.5" fill="#4d5725"/>
+                  <circle cx="88" cy="4" r="2.5" fill="#4d5725"/>
+                </g>
+
+                <!-- 3 serviettes alignées (jour, nuit, mini) -->
+                <g transform="translate(200 400)">
+                  <!-- Mini (gauche) -->
+                  <g transform="translate(-150 -10) rotate(-12)">
+                    <rect x="0" y="0" width="80" height="32" rx="6" fill="url(#p4-pad-mini)"/>
+                    <text x="40" y="20" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="9" fill="#ebded4">S</text>
+                  </g>
+                  <!-- Jour (centre) -->
+                  <g transform="translate(-50 -20)">
+                    <rect x="0" y="0" width="100" height="42" rx="8" fill="url(#p4-pad-day)"/>
+                    <text x="50" y="27" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="11" fill="#731e1d">M</text>
+                  </g>
+                  <!-- Nuit (droite) -->
+                  <g transform="translate(70 -10) rotate(12)">
+                    <rect x="0" y="0" width="110" height="46" rx="9" fill="url(#p4-pad-night)"/>
+                    <text x="55" y="29" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="12" fill="#ebded4">L</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Kit Découverte</h3>
+              <p>1 jour + 1 nuit + 1 mini · 2 sacs inclus</p>
+            </div>
+            <span class="price">39€<small>49€</small></span>
+          </div>
+        </article>
+
+        <!-- Produit 5 — Kit Cycle Complet -->
+        <article class="product-card reveal" data-category="kit">
+          <div class="product-media">
+            <span class="badge">Édition limitée</span>
+            <div class="product-visual product-visual-5">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Kit Cycle Complet Midyk">
+                <defs>
+                  <linearGradient id="p5-pad-a" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#a05754"/>
+                    <stop offset="100%" stop-color="#731e1d"/>
+                  </linearGradient>
+                  <linearGradient id="p5-pad-b" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#c9b29a"/>
+                    <stop offset="100%" stop-color="#7c6347"/>
+                  </linearGradient>
+                  <linearGradient id="p5-pad-c" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#7d8b3f"/>
+                    <stop offset="100%" stop-color="#4d5725"/>
+                  </linearGradient>
+                  <linearGradient id="p5-bag" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#4d5725"/>
+                    <stop offset="100%" stop-color="#363d1a"/>
+                  </linearGradient>
+                  <pattern id="p5-mesh-dots" x="0" y="0" width="7" height="7" patternUnits="userSpaceOnUse">
+                    <circle cx="3.5" cy="3.5" r="0.7" fill="#7c6347" opacity="0.5"/>
+                  </pattern>
+                </defs>
+
+                <ellipse cx="200" cy="460" rx="170" ry="14" fill="#000" opacity="0.15"/>
+
+                <!-- Grand sac waterproof vert -->
+                <g transform="translate(40 70)">
+                  <path d="M0 40 Q0 0 40 0 L150 0 Q190 0 190 40 L190 340 Q190 380 150 380 L40 380 Q0 380 0 340 Z" fill="url(#p5-bag)"/>
+                  <path d="M10 50 Q10 10 50 10 L60 10 L60 370 L40 370 Q10 370 10 340 Z" fill="#fff" opacity="0.06"/>
+                  <line x1="16" y1="50" x2="174" y2="50" stroke="#ebded4" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+                  <circle cx="174" cy="50" r="5" fill="#ebded4"/>
+                  <!-- 9 serviettes empilées dans le sac (visibles via grille) -->
+                  <g transform="translate(20 80)">
+                    <!-- Rangée 1 -->
+                    <rect x="0" y="0" width="46" height="22" rx="4" fill="url(#p5-pad-a)"/>
+                    <rect x="52" y="0" width="46" height="22" rx="4" fill="url(#p5-pad-b)"/>
+                    <rect x="104" y="0" width="46" height="22" rx="4" fill="url(#p5-pad-c)"/>
+                    <!-- Rangée 2 -->
+                    <rect x="0" y="28" width="46" height="22" rx="4" fill="url(#p5-pad-b)"/>
+                    <rect x="52" y="28" width="46" height="22" rx="4" fill="url(#p5-pad-a)"/>
+                    <rect x="104" y="28" width="46" height="22" rx="4" fill="url(#p5-pad-b)"/>
+                    <!-- Rangée 3 -->
+                    <rect x="0" y="56" width="46" height="22" rx="4" fill="url(#p5-pad-c)"/>
+                    <rect x="52" y="56" width="46" height="22" rx="4" fill="url(#p5-pad-b)"/>
+                    <rect x="104" y="56" width="46" height="22" rx="4" fill="url(#p5-pad-a)"/>
+                  </g>
+                  <!-- Logo et compteur -->
+                  <text x="95" y="220" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="8" letter-spacing="3" fill="#ebded4" opacity="0.7">— CYCLE COMPLET —</text>
+                  <text x="95" y="270" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="60" fill="#ebded4">9</text>
+                  <text x="95" y="295" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9" letter-spacing="3" fill="#ebded4" opacity="0.6">SERVIETTES</text>
+                  <text x="95" y="340" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#ebded4" opacity="0.85">Midyk</text>
+                </g>
+
+                <!-- Sac de séchage en bas à droite -->
+                <g transform="translate(245 290) rotate(10)">
+                  <path d="M0 20 Q0 0 20 0 L110 0 Q130 0 130 20 L130 145 Q130 165 110 165 L20 165 Q0 165 0 145 Z" fill="#f5ede5"/>
+                  <rect x="0" y="20" width="130" height="142" fill="url(#p5-mesh-dots)"/>
+                  <path d="M30 5 Q65 -10 100 5" stroke="#4d5725" stroke-width="1.5" fill="none"/>
+                  <circle cx="30" cy="5" r="3" fill="#4d5725"/>
+                  <circle cx="100" cy="5" r="3" fill="#4d5725"/>
+                  <text x="65" y="90" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#4d5725" opacity="0.7">séchage</text>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Kit Cycle Complet</h3>
+              <p>9 serviettes + sac waterproof XL + sac séchage</p>
+            </div>
+            <span class="price">89€</span>
+          </div>
+        </article>
+
+        <!-- Produit 6 — Pack Nuit XL -->
+        <article class="product-card reveal" data-category="nuit">
+          <div class="product-media">
+            <div class="product-visual product-visual-6">
+              <svg class="pack-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Pack Midyk Nuit Taille XL">
+                <defs>
+                  <linearGradient id="p6-pad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#a05754"/>
+                    <stop offset="100%" stop-color="#5e1817"/>
+                  </linearGradient>
+                  <linearGradient id="p6-bag" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#2a0c0c"/>
+                    <stop offset="100%" stop-color="#0f0404"/>
+                  </linearGradient>
+                  <linearGradient id="p6-mesh" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#4a1a1a"/>
+                    <stop offset="100%" stop-color="#2a0c0c"/>
+                  </linearGradient>
+                  <pattern id="p6-grid" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <path d="M0 0 L6 0 M0 0 L0 6" stroke="#ebded4" stroke-width="0.3" opacity="0.3"/>
+                  </pattern>
+                </defs>
+
+                <ellipse cx="200" cy="460" rx="160" ry="14" fill="#000" opacity="0.4"/>
+
+                <!-- Grand sac waterproof XL -->
+                <g transform="translate(80 60) rotate(-3)">
+                  <path d="M0 45 Q0 0 45 0 L195 0 Q240 0 240 45 L240 350 Q240 395 195 395 L45 395 Q0 395 0 350 Z" fill="url(#p6-bag)"/>
+                  <!-- Reflet luxe -->
+                  <path d="M15 60 Q15 15 60 15 L75 15 L75 380 L45 380 Q15 380 15 350 Z" fill="#fff" opacity="0.05"/>
+                  <line x1="20" y1="58" x2="220" y2="58" stroke="#ebded4" stroke-width="1" opacity="0.5" stroke-dasharray="2 2"/>
+                  <circle cx="218" cy="58" r="6" fill="#731e1d" stroke="#ebded4" stroke-width="0.5"/>
+                  <!-- Logo XL -->
+                  <text x="120" y="200" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="44" fill="#ebded4">Midyk</text>
+                  <line x1="80" y1="220" x2="160" y2="220" stroke="#ebded4" stroke-width="0.5" opacity="0.4"/>
+                  <text x="120" y="245" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10" letter-spacing="6" fill="#ebded4" opacity="0.7">NUIT — XL</text>
+                </g>
+
+                <!-- Sac séchage en bas à gauche -->
+                <g transform="translate(40 320) rotate(-12)">
+                  <path d="M0 18 Q0 0 18 0 L92 0 Q110 0 110 18 L110 130 Q110 148 92 148 L18 148 Q0 148 0 130 Z" fill="url(#p6-mesh)"/>
+                  <rect x="0" y="18" width="110" height="125" fill="url(#p6-grid)"/>
+                  <path d="M22 4 Q55 -8 88 4" stroke="#ebded4" stroke-width="1.5" fill="none" opacity="0.7"/>
+                  <circle cx="22" cy="4" r="2.5" fill="#ebded4" opacity="0.7"/>
+                  <circle cx="88" cy="4" r="2.5" fill="#ebded4" opacity="0.7"/>
+                </g>
+
+                <!-- 2 grandes serviettes XL en bas à droite -->
+                <g transform="translate(195 350)">
+                  <g transform="translate(15 35) rotate(8)">
+                    <rect x="0" y="0" width="155" height="62" rx="11" fill="url(#p6-pad)" opacity="0.85"/>
+                  </g>
+                  <g transform="translate(0 0) rotate(-2)">
+                    <rect x="0" y="0" width="155" height="62" rx="11" fill="url(#p6-pad)"/>
+                    <rect x="-10" y="22" width="14" height="18" rx="3" fill="url(#p6-pad)" opacity="0.7"/>
+                    <rect x="151" y="22" width="14" height="18" rx="3" fill="url(#p6-pad)" opacity="0.7"/>
+                    <circle cx="155" cy="31" r="2" fill="#ebded4"/>
+                    <text x="78" y="36" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#ebded4">Midyk</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <button class="quick-add">Ajouter +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Midyk Nuit — Taille XL</h3>
+              <p>2 serviettes + sac waterproof + sac séchage</p>
+            </div>
+            <span class="price">32€</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       6. COMMENT ÇA MARCHE
+  ====================================================== -->
+  <section class="how-it-works" id="fonctionnement">
+    <div class="container">
+      <div class="how-header">
+        <p class="eyebrow reveal">— Mode d'emploi</p>
+        <h2 class="section-title reveal">
+          Aussi simple<br/>qu'<em>évident</em>.
+        </h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <h3>Je porte</h3>
+          <p>
+            Je clipse ma serviette Midyk sur ma culotte grâce aux ailettes
+            avec bouton pression. Confort assuré toute la journée.
+          </p>
+        </div>
+
+        <div class="step-line reveal"></div>
+
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <h3>Je rince</h3>
+          <p>
+            Après usage, je rince à l'eau froide jusqu'à ce que l'eau
+            soit claire. Je peux aussi la stocker dans une pochette étanche.
+          </p>
+        </div>
+
+        <div class="step-line reveal"></div>
+
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <h3>Je lave</h3>
+          <p>
+            En machine à 30°C ou 40°C avec mon linge habituel.
+            Pas d'adoucissant pour préserver l'absorption.
+          </p>
+        </div>
+
+        <div class="step-line reveal"></div>
+
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <h3>Je réutilise</h3>
+          <p>
+            Je laisse sécher à l'air libre. Et c'est reparti pour
+            plus de 300 cycles d'utilisation. Magique.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       7. AVIS CLIENTS
+  ====================================================== -->
+  <section class="reviews" id="avis">
+    <div class="container">
+      <div class="reviews-header">
+        <p class="eyebrow reveal">— Témoignages</p>
+        <h2 class="section-title reveal">
+          Elles l'ont <em>adopté</em>.
+        </h2>
+        <div class="reviews-rating reveal">
+          <div class="stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <span class="rating-text"><strong>4.9/5</strong> sur 2&nbsp;347 avis vérifiés</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="stars small">★★★★★</div>
+          <p>
+            "J'ai testé pendant 3 cycles avant d'en parler.
+            Verdict&nbsp;: je ne reviendrai jamais en arrière. Doux, fiable,
+            et j'ai l'impression de respirer enfin."
+          </p>
+          <div class="review-author">
+            <div class="avatar avatar-1"></div>
+            <div>
+              <strong>Sophie M.</strong>
+              <span>Cliente depuis 8 mois</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="stars small">★★★★★</div>
+          <p>
+            "Le confort est incomparable. Je n'ai plus aucune irritation
+            et je trouve l'idée tellement plus saine. Petit budget au début,
+            mais énormément d'économies sur le long terme."
+          </p>
+          <div class="review-author">
+            <div class="avatar avatar-2"></div>
+            <div>
+              <strong>Marion L.</strong>
+              <span>Cliente depuis 1 an</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="stars small">★★★★★</div>
+          <p>
+            "Le packaging est superbe, le produit irréprochable.
+            On sent vraiment la marque qui prend soin de nous.
+            Bravo à toute l'équipe Midyk."
+          </p>
+          <div class="review-author">
+            <div class="avatar avatar-3"></div>
+            <div>
+              <strong>Inès D.</strong>
+              <span>Cliente depuis 4 mois</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="stars small">★★★★★</div>
+          <p>
+            "Je recommande à toutes mes copines. Discret, efficace,
+            et l'idée de réduire mes déchets me fait du bien. Le kit nuit
+            est une révélation."
+          </p>
+          <div class="review-author">
+            <div class="avatar avatar-4"></div>
+            <div>
+              <strong>Camille R.</strong>
+              <span>Cliente depuis 6 mois</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       8. FAQ
+  ====================================================== -->
+  <section class="faq" id="faq">
+    <div class="container faq-container">
+      <div class="faq-left reveal">
+        <p class="eyebrow">— FAQ</p>
+        <h2 class="section-title">
+          Toutes vos<br/><em>questions</em>.
+        </h2>
+        <p class="section-lead">
+          Une question ne trouve pas sa réponse&nbsp;?
+          Notre équipe vous répond sous 24h.
+        </p>
+        <a href="#" class="btn btn-outline">Nous contacter</a>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>
+            <span>Combien de serviettes me faut-il pour un cycle&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Nous recommandons entre 6 et 9 serviettes pour un cycle complet.
+              Notre Kit Cycle Complet est conçu pour couvrir l'ensemble de vos besoins,
+              du jour à la nuit, avec différentes tailles.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Comment laver mes serviettes&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Rincez d'abord à l'eau froide pour enlever le sang.
+              Lavez ensuite en machine à 30°C ou 40°C avec votre linge habituel.
+              Évitez l'adoucissant qui réduirait le pouvoir absorbant.
+              Faites sécher à l'air libre, jamais au sèche-linge.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Combien de temps durent vos serviettes&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Nos serviettes Midyk sont conçues pour durer plus de 300 lavages,
+              soit environ 5 ans d'utilisation. Un investissement durable
+              qui vous fait économiser environ 1&nbsp;800€ sur 5 ans.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Sont-elles vraiment fiables&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Absolument. Notre triple couche absorbante en bambou retient
+              jusqu'à 4 fois son poids en liquide. La membrane imperméable
+              respirante garantit une protection totale, même la nuit.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Où sont fabriquées les serviettes&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Toutes nos serviettes sont fabriquées dans un atelier partenaire
+              en France, près de Lyon. Nous travaillons avec des matières premières
+              certifiées GOTS et Oeko-Tex pour garantir une qualité irréprochable.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Et si je ne suis pas satisfaite&nbsp;?</span>
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Nous offrons une garantie satisfaite ou remboursée de 60 jours.
+              Si Midyk ne vous convient pas, nous reprenons le produit et
+              vous remboursons intégralement. Sans condition.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       9. NEWSLETTER
+  ====================================================== -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-card reveal">
+        <div class="newsletter-text">
+          <p class="eyebrow eyebrow-light">— Le club Midyk</p>
+          <h2>
+            Rejoignez la <em>communauté</em>.
+          </h2>
+          <p>
+            -10% sur votre première commande, des conseils bien-être,
+            et nos nouveautés en avant-première.
+          </p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="votre@email.com" required />
+          <button type="submit">
+            <span>S'inscrire</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo logo-light">
+            <span class="logo-mark">✿</span>
+            <span class="logo-text">Midyk</span>
+          </a>
+          <p>
+            Des serviettes hygiéniques lavables pensées avec soin,
+            pour vous et pour la planète.
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19.6 6.3c-1.5-.4-2.7-1.6-3.1-3.1V3h-3.1v12.5c0 1.5-1.3 2.8-2.8 2.8s-2.8-1.3-2.8-2.8 1.3-2.8 2.8-2.8c.3 0 .6 0 .8.1v-3.2c-.3 0-.5-.1-.8-.1C7.5 9.5 5 12 5 15.3S7.5 21 10.6 21s5.6-2.5 5.6-5.6V9.6c1.2.9 2.7 1.4 4.3 1.4V7.9c-.3 0-.6-.1-.9-.2"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M11 7c3 0 5 2 5 4.5S14 16 12 16c-1 0-2-.5-2-1.5L9 21"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique</h4>
+          <a href="#">Toutes les serviettes</a>
+          <a href="#">Midyk Jour</a>
+          <a href="#">Midyk Nuit</a>
+          <a href="#">Kits</a>
+          <a href="#">Cartes cadeaux</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>À propos</h4>
+          <a href="#">Notre histoire</a>
+          <a href="#">Nos engagements</a>
+          <a href="#">Fabrication</a>
+          <a href="#">Presse</a>
+          <a href="#">Recrutement</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aide</h4>
+          <a href="#">Livraison & retours</a>
+          <a href="#">FAQ</a>
+          <a href="#">Nous contacter</a>
+          <a href="#">Suivi de commande</a>
+          <a href="#">Programme parrainage</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Midyk — Tous droits réservés.</p>
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">CGV</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Curseur custom -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
